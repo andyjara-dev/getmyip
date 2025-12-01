@@ -1,0 +1,16 @@
+{
+  "name": "damemiip",
+  "version": "1.0.0",
+  "description": "API simple para obtener tu dirección IP",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["ip", "api", "ipv4", "ipv6"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
